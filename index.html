@@ -2,563 +2,507 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Future Work</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071521" />
+    <meta
+      name="description"
+      content="데이터베이스 운영부터 제조 현장 MES, 공공 데이터 아키텍처까지. 퓨처워크의 실제 수행 경험과 사업 분야를 소개합니다."
+    />
+    <title>퓨처워크 | 현장 데이터가 연결되면, 산업의 방식이 달라집니다</title>
 
-    <link
-      rel="apple-touch-icon"
-      sizes="57x57"
-      href="./src/img/favicon/apple-icon-57x57.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="60x60"
-      href="./src/img/favicon/apple-icon-60x60.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="72x72"
-      href="./src/img/favicon/apple-icon-72x72.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="76x76"
-      href="./src/img/favicon/apple-icon-76x76.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="114x114"
-      href="./src/img/favicon/apple-icon-114x114.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="120x120"
-      href="./src/img/favicon/apple-icon-120x120.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="144x144"
-      href="./src/img/favicon/apple-icon-144x144.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="152x152"
-      href="./src/img/favicon/apple-icon-152x152.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="./src/img/favicon/apple-icon-180x180.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="192x192"
-      href="./src/img/favicon/android-icon-192x192.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./src/img/favicon/favicon-32x32.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="96x96"
-      href="./src/img/favicon/favicon-96x96.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="./src/img/favicon/favicon-16x16.png"
-    />
+    <link rel="apple-touch-icon" sizes="57x57" href="./src/img/favicon/apple-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="60x60" href="./src/img/favicon/apple-icon-60x60.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="./src/img/favicon/apple-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="./src/img/favicon/apple-icon-76x76.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="./src/img/favicon/apple-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="./src/img/favicon/apple-icon-120x120.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="./src/img/favicon/apple-icon-144x144.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="./src/img/favicon/apple-icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./src/img/favicon/apple-icon-180x180.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./src/img/favicon/android-icon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./src/img/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="./src/img/favicon/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./src/img/favicon/favicon-16x16.png" />
     <link rel="manifest" href="./src/img/favicon/manifest.json" />
-    <meta name="msapplication-TileColor" content="#ffffff" />
-    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="msapplication-TileColor" content="#071521" />
+    <meta name="msapplication-TileImage" content="./src/img/favicon/ms-icon-144x144.png" />
 
-    <!-- css -->
-    <link rel="stylesheet" href="./src/css/globals.css" />
-    <!-- 제이쿼리 js -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <!-- wow js -->
-    <script src="wow.js"></script>
-    <link rel="stylesheet" href="/src/css/animate.css" />
-
-    <!-- gsap js -->
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-    <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
-
-    <script src="./index.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="stylesheet" href="./src/css/renewal.css" />
+    <script src="./src/js/home.js" defer></script>
   </head>
-  <body>
-    <!-- header -->
-    <header class="header">
-      <div class="container">
-        <h1>
-          <img src="./src/img/logo.png" alt="future work logo" />
-          <span>Future Work</span>
-        </h1>
-
-        <div class="menu-box">
-          <p class="moving-bar"></p>
-          <ul class="menu">
-            <li class="menuItem">
-              <a href="#sec1">회사소개</a>
-            </li>
-            <li class="menuItem">
-              <a href="#sec2">스마트 공장</a>
-            </li>
-            <li class="menuItem">
-              <a href="#sec3">스마트 드론</a>
-            </li>
-            <li class="menuItem">
-              <a href="#sec4">스마트 팜</a>
-            </li>
-          </ul>
-        </div>
-
-        <ul class="icon-list">
-          <li class="clickEmail">
-            <div id="notification">
-              문의 이메일이 클립보드에 복사되었습니다.
-            </div>
-            <img
-              src="./src/img/send_mail_icon.png"
-              alt="sendemail"
-              class="send-email"
-              id="copyButton"
-            />
-          </li>
-          <li class="mobile-menu">
-            <img
-              src="./src/img/menu_icon.png"
-              alt="sendemail"
-              class="mobile-menu-img"
-              id="copyButton"
-            />
-          </li>
-          <li class="mobile-menu-list">
-            <ul>
-              <li class="menuItem">
-                <a href="#sec1">회사소개</a>
-              </li>
-              <li class="menuItem">
-                <a href="#sec2">스마트 공장</a>
-              </li>
-              <li class="menuItem">
-                <a href="#sec3">스마트 드론</a>
-              </li>
-              <li class="menuItem">
-                <a href="#sec4">스마트 팜</a>
-              </li>
-            </ul>
-          </li>
-        </ul>
-      </div>
+  <body id="top">
+    <a class="skip-link" href="#main">본문 바로가기</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="퓨처워크 홈페이지 처음으로">
+        <img class="brand-logo" src="./src/img/logo.png" alt="" />
+        <span class="brand-name">FUTURE<span>WORK</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="주요 메뉴">
+        <a href="#sec1">회사소개</a>
+        <a href="#sec2">스마트 공장</a>
+        <a href="#sec3">스마트 드론</a>
+        <a href="#sec4">스마트 팜</a>
+        <a href="#projects">주요 실적</a>
+        <a class="nav-contact" href="#contact">프로젝트 문의 <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
-    <div class="header-hide-box"></div>
-    <!-- header end -->
 
-    <!-- banner -->
-    <section class="main-banner-sec parallax">
-      <img src="./src/img/bannerbg.png" alt="배경 이미지" class="banner-img" />
-      <div class="container">
-        <h2 class="wow" id="animatedHeading">
-          미래 에너지 Saving & <br />
-          All one Tech 플랫폼의 선두주자
-        </h2>
-        <p class="wow fadeInUp" data-wow-delay=".2s">
-          우리는 지속 가능한 미래를 위해 최선을 다합니다.<br />
-          에너지 절감과 혁신 기술을 통해 함께 성장하는 세상을 만들어갑니다.
-        </p>
-      </div>
-    </section>
-    <!-- banner end -->
-
-    <!-- section 1 -->
-    <section class="section whoarewe" id="sec1">
-      <div class="container">
-        <div class="title-box fix-title mobileWowfade">
-          <span class="menu">WHO ARE WE</span>
-          <h3 class="title">
-            <span class="point-color">혁신을 주도하는 기업 퓨쳐워크, </span
-            ><br />
-            미래를 설계하다
-          </h3>
-          <p class="sub-title">
-            4차 산업혁명과 에너지 혁명 속에서 고객 맞춤형 솔루션으로 미래를
-            선도합니다.
+    <main id="main">
+      <section class="hero dark-section" aria-labelledby="hero-title">
+        <div class="hero-grid"></div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> DATA · SYSTEM · FIELD</p>
+          <h1 id="hero-title">현장 데이터가 연결되면<br /><span>산업의 방식이 달라집니다.</span></h1>
+          <p class="hero-description">
+            데이터베이스 운영부터 제조 현장 MES, 공공 데이터 아키텍처까지.<br class="desktop-only" />
+            퓨처워크는 현장의 문제를 실제 시스템과 데이터 흐름으로 구현합니다.
           </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">수행 사례 보기 <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#expertise">우리가 하는 일 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-proof">
+            <span class="proof-dot"></span><span>공공·철도 데이터</span><b></b>
+            <span>제조 현장 MES</span><b></b><span>데이터 아키텍처</span>
+          </div>
         </div>
+        <div class="hero-visual" aria-label="데이터 허브를 중심으로 철도 데이터베이스, 제조 MES, 공공 데이터가 연결되는 3D 시각화" role="img">
+          <div class="visual-caption"><span>CONNECTED OPERATIONS</span><span>FW / 01</span></div>
+          <canvas id="data-sphere" aria-hidden="true"></canvas>
+          <div class="orbit-label label-rail"><span class="label-icon">DB</span><span>RAIL<br /><small>DATABASE</small></span></div>
+          <div class="orbit-label label-mes"><span class="label-icon">MES</span><span>SMART<br /><small>FACTORY</small></span></div>
+          <div class="orbit-label label-public"><span class="label-icon">DA</span><span>PUBLIC<br /><small>DATA</small></span></div>
+          <div class="visual-foot"><span>DATA IN MOTION</span><span class="visual-track"><i></i></span><span>37.56° N</span></div>
+        </div>
+        <a class="scroll-cue" href="#projects"><span>SCROLL TO EXPLORE</span><i></i></a>
+        <div class="hero-index" aria-hidden="true">01 <span>/</span> 05</div>
+      </section>
 
-        <ul class="whoarewe-list">
-          <li class="mobileWowfade">
-            <div class="whoarewe-img">
-              <img src="./src/img/whoarewe01.png" alt="SI / ITO 사업 이미지" />
+      <section class="proof-strip" aria-label="주요 수행 경험">
+        <div class="proof-strip-inner">
+          <div><span class="proof-number">01</span><span>철도 데이터베이스 운영</span></div>
+          <div><span class="proof-number">02</span><span>스마트공장 MES 구축</span></div>
+          <div><span class="proof-number">03</span><span>현장 데이터 연계</span></div>
+          <div><span class="proof-number">04</span><span>공공 데이터 현황분석</span></div>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="sec1" aria-labelledby="about-title">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> WHO ARE WE</p>
+            <h2 id="about-title">혁신을 주도하는 기업 퓨쳐워크,<br /><span>미래를 설계하다</span></h2>
+          </div>
+          <p class="section-intro">4차 산업혁명과 에너지 혁명 속에서 고객 맞춤형 솔루션으로 미래를 선도합니다.</p>
+        </div>
+        <div class="topic-grid">
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/whoarewe01.png" alt="SI / ITO 사업 이미지" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">01</span>
+              <h3>SI / ITO 사업</h3>
+              <p>10년 이상 초·중·고 학교를 대상으로 오프라인 사업을 추진해 온 경험을 바탕으로, 기업 대상으로 전체 IT 부문을 수주하고 있습니다. 당사는 컨설팅(기업 분석), SI(시스템 구축), ITO(운영·유지 보수)를 담당하며, 상기 기업의 협력 업체까지 스마트 공장 사업을 필두로 SI 사업을 추진할 예정입니다.</p>
             </div>
-            <h4>SI / ITO 사업</h4>
-            <p>
-              10년 이상 초·중·고 학교를 대상으로 오프라인 사업을 추진해 온
-              경험을 바탕으로, <br />
-              기업 대상으로 전체 IT 부문을 수주하고 있습니다.<br />
-              당사는 컨설팅(기업 분석), SI(시스템 구축), ITO(운영·유지 보수)를
-              담당하며,<br />
-              상기 기업의 협력 업체까지 스마트 공장 사업을 필두로 SI 사업을
-              추진할 예정입니다.
-            </p>
-          </li>
-          <li class="mobileWowfade">
-            <div class="whoarewe-img">
-              <img
-                src="./src/img/whoarewe02.png"
-                alt="스마트 공장과 산업단지의 혁신"
-              />
+          </article>
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/whoarewe02.png" alt="스마트 공장과 산업단지의 혁신" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">02</span>
+              <h3>스마트 공장과 산업단지의 혁신</h3>
+              <p>올해 스마트 공장 사업을 통해 목표 매출 20억 원 중 설립 2달 만에 15%를 달성하였습니다. 현재 민간기업을 대상으로 IT 컨설팅 및 통합 시스템 구축 사업을 추진 중이며, 목표 매출은 25억 원입니다. 차별화된 IT 구축 기술을 통해 통합 시스템을 구축하여 공장주들의 개별 니즈를 만족시킬 수 있습니다.</p>
             </div>
-            <h4>스마트 공장과 산업단지의 혁신</h4>
-            <p>
-              올해 스마트 공장 사업을 통해 목표 매출 20억 원 중 설립 2달 만에
-              15%를 달성하였습니다.<br />
-              현재 민간기업을 대상으로 IT 컨설팅 및 통합 시스템 구축 사업을 추진
-              중이며,<br />
-              목표 매출은 25억 원입니다.<br />
-              차별화된 IT 구축 기술을 통해 통합 시스템을 구축하여 공장주들의
-              개별 니즈를 만족시킬 수 있습니다.
-            </p>
-          </li>
-          <li class="mobileWowfade">
-            <div class="whoarewe-img">
-              <img src="./src/img/whoarewe03.png" alt="양방향 플랫폼 보유" />
+          </article>
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/whoarewe03.png" alt="양방향 플랫폼 보유" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">03</span>
+              <h3>양방향 플랫폼 보유</h3>
+              <p>대기업은 대기업 중심의 단방향 사업 전략을 추진 중입니다. 하지만 당사의 제품은 양방향 플랫폼을 통해 다른 기업과 협업 및 상생이 가능합니다. 또한, 당사 제품은 모듈 형식으로 제공할 수 있는 것이 큰 특장점이며, 국내뿐만 아니라 해외 수출도 용이합니다.</p>
             </div>
-            <h4>양방향 플랫폼 보유</h4>
-            <p>
-              대기업은 대기업 중심의 단방향 사업 전략을 추진 중입니다.<br />
-              하지만 당사의 제품은 양방향 플랫폼을 통해 다른 기업과 협업 및
-              상생이 가능합니다.<br />
-              또한, 당사 제품은 모듈 형식으로 제공할 수 있는 것이 큰
-              특장점이며,<br />
-              국내뿐만 아니라 해외 수출도 용이합니다.
-            </p>
-          </li>
-        </ul>
-      </div>
-    </section>
-    <!-- section 1 end-->
+          </article>
+        </div>
+      </section>
 
-    <!-- section 2 -->
-    <section class="section factory" id="sec2">
-      <div class="title-box container mobileWowfade">
-        <span class="menu">스마트 공장</span>
-        <h3 class="title">
-          <span class="point-color">스마트 공장과 산업단지 혁신 사업</span
-          >을<br />
-          통해 앞으로 나아갑니다
-        </h3>
-        <p class="sub-title">첨단 기술로 제조업의 미래를 선도합니다</p>
-        <ul class="factory-list">
-        
-          <li class="mobileWowfade">
-            <div class="factory-text">
-              <img src="./src/img/factory_title_icon1.png" alt="인쇄 아이콘" class="factory-title-icon">
-              <span class="sub-title">스마트공장 구축 및 고도화 사업</span>
-              <h4 class="title">인쇄 공정별 스마트 관리</h4>
-              <p class="content">제조 현장 Data를 실시간으로 집계하여 자원의 낭비를 줄이고 자원을 효율화하여 제조 경쟁력을 높이며, ERP 시스템에서도 데이터 사용이 가능합니다.</p>
-              <div class="moving-icon-box">
-                <img src="./src/img/factory_gif1.gif" alt="움직이는 아이콘">
-                <span>
-                  <span>
-                    선도형 스마트 공장 착수(2024.10.07)
-                    <img src="./src/img/alert-circle-outline.svg" alt="클릭">
-                  </span>
-                </span>
-
-                <div class="tooltip">
-                  <p>스마트공장 협약 체결 이미지 첨부</p>
-                  <img src="./src/img/site_blur.png" alt="이미지 첨부">
-                </div>
-
+      <section class="factory section-pad" id="sec2" aria-labelledby="factory-title">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> SMART FACTORY</p>
+            <h2 id="factory-title">스마트 공장과 산업단지 혁신 사업을<br /><span>통해 앞으로 나아갑니다</span></h2>
+          </div>
+          <p class="section-intro">첨단 기술로 제조업의 미래를 선도합니다</p>
+        </div>
+        <div class="topic-grid">
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/factory01.png" alt="인쇄 공정별 스마트 관리" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">01</span>
+              <p class="topic-kicker">스마트공장 구축 및 고도화 사업</p>
+              <h3>인쇄 공정별 스마트 관리</h3>
+              <p>제조 현장 Data를 실시간으로 집계하여 자원의 낭비를 줄이고 자원을 효율화하여 제조 경쟁력을 높이며, ERP 시스템에서도 데이터 사용이 가능합니다.</p>
+              <div class="biz-chip">
+                <img src="./src/img/factory_gif1.gif" alt="" />
+                <button class="chip-toggle" type="button" data-modal="songun-modal">선도형 스마트 공장 완료(2026.08.12)</button>
               </div>
             </div>
-            <div class="img-box">
-              <img src="./src/img/factory01.png" alt="스마트 공장 기술" />
-            </div>
-          </li>
-          <li class="mobileWowfade reverse">
-            <div class="factory-text">
-              <img src="./src/img/factory_title_icon2.png" alt="인쇄 아이콘" class="factory-title-icon">
-              <span class="sub-title">스마트 시설 관리와 지능형 인프라 구축</span>
-              <h4 class="title">산업단지 혁신 사례</h4>
-              <p class="content">40년 이상 된 국내 최대의 남동공단 사업의 ‘문화가 있는 산단’ 사업 참여에 준비 중입니다.</p>
-              <div class="moving-icon-box">
-                <img src="./src/img/factory_gif2.gif" alt="움직이는 아이콘">
+          </article>
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/factory02.png" alt="산업단지 혁신 사례" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">02</span>
+              <p class="topic-kicker">스마트 시설 관리와 지능형 인프라 구축</p>
+              <h3>산업단지 혁신 사례</h3>
+              <p>40년 이상 된 국내 최대의 남동공단 사업의 ‘문화가 있는 산단’ 사업 참여에 준비 중입니다.</p>
+              <div class="biz-chip">
+                <img src="./src/img/factory_gif2.gif" alt="" />
                 <span>문화가 있는 산단</span>
               </div>
             </div>
-            <div class="img-box">
-              <img src="./src/img/factory02.png" alt="스마트 공장 기술" />
-            </div>
-          </li>
-          
-          <li class="mobileWowfade">
-            <div class="factory-text">
-              <img src="./src/img/factory_title_icon3.png" alt="인쇄 아이콘" class="factory-title-icon">
-              <span class="sub-title">자동화와 IoT 기술 적용</span>
-              <h4 class="title">스마트 공장 기술</h4>
-              <p class="content">
-                최신 스마트 공장 기술을 활용하여 생산 과정의 자동화 및 데이터
-                분석을 통한 생산성 향상을 실현합니다.
-              </p>
-              <div class="moving-icon-box">
-                <img src="./src/img/factory_gif3.gif" alt="움직이는 아이콘">
+          </article>
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/factory03.png" alt="스마트 공장 기술" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">03</span>
+              <p class="topic-kicker">자동화와 IoT 기술 적용</p>
+              <h3>스마트 공장 기술</h3>
+              <p>최신 스마트 공장 기술을 활용하여 생산 과정의 자동화 및 데이터 분석을 통한 생산성 향상을 실현합니다.</p>
+              <div class="biz-chip">
+                <img src="./src/img/factory_gif3.gif" alt="" />
                 <span>기업의 의사결정을 위한 자동화된 데이터 수집</span>
               </div>
             </div>
-            <div class="img-box">
-              <img src="./src/img/factory03.png" alt="스마트 공장 기술" />
-            </div>
-          </li>
-        </ul>
-      </div>
-    </section>
-    <!-- section 2 end -->
-
-    <!-- section 3 -->
-    <section class="drone" id="sec3">
-      <div class="container">
-        <div class="title-box mobileWowfade">
-          <h3>Smart Drone</h3>
-          <div class="right-text">
-            <h4>스마트 드론 기술 소개</h4>
-            <p>혁신적인 자율 비행 기능과 응용</p>
-          </div>
+          </article>
         </div>
+      </section>
 
-        <ul class="drone-list mobileWowfade">
-          <li>
-            <h5>1. 자율 비행 기술</h5>
-            <span>AI 기반 자율 비행 시스템 도입</span>
-            <p>
-              최신 AI 기술을 적용한 스마트 드론의 자율 비행 시스템을 제공하여
-              실시간 장애물 인식과 피해 조치 능력을 갖춘 드론 서비스 통하여
-              안전하고 효율적인 비행을 가능하게 합니다.
-            </p>
-            <img
-              src="./src/img/drone01.png"
-              alt="AI 기반 자율 비행 시스템 도입 이미지"
-            />
-          </li>
-          <li>
-            <h5>2. 응용 사례</h5>
-            <span>다양한 산업 및 서비스 분야 적용 사례</span>
-            <p>
-              스마트 드론이 농업, 건설, 물류 등 다양한 산업과 서비스 분야에서
-              서비스가 가능합니다.
-            </p>
-            <img
-              src="./src/img/drone02.png"
-              alt="AI 기반 자율 비행 시스템 도입 이미지"
-            />
-          </li>
-          <li>
-            <h5>3. 구축 사례(예정)</h5>
-            <span>4,400평규모의 신축공장 드론 서비스</span>
-            <p>2MW 규모의 태양광 검사 서비스 및 공장 방범서비스</p>
-            <img
-              src="./src/img/drone03.png"
-              alt="AI 기반 자율 비행 시스템 도입 이미지"
-            />
-          </li>
-        </ul>
-      </div>
-    </section>
-    <!-- section 3 end -->
-
-    <!-- section 4 -->
-    <section class="smartFarm mobileWowfade" id="sec4">
-      <div class="container">
-        <div class="title-box">
-          <img src="./src/img/smart_farm_icon.png" alt="스마트팜 아이콘" />
+      <section class="drone section-pad" id="sec3" aria-labelledby="drone-title">
+        <div class="section-head reveal">
           <div>
-            <p class="sub-title">디지털 농업의 혁신과 생산성 증대</p>
-            <h3 class="title">스마트 팜 기술 소개</h3>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> SMART DRONE</p>
+            <h2 id="drone-title">스마트 드론 기술 소개<br /><span>자율 비행과 현장 적용</span></h2>
           </div>
-          <img src="./src/img/smart_farm_icon.png" alt="스마트팜 아이콘" />
+          <p class="section-intro">혁신적인 자율 비행 기능과 응용</p>
         </div>
-      </div>
-
-      <div class="wrapper">
-        <div class="cols">
-          <div class="col" ontouchstart="this.classList.toggle('hover');">
-            <div class="container">
-              <div
-                class="front"
-                style="background-image: url(./src/img/smartFarm_01.png)"
-              >
-                <div class="inner">
-                  <p>IoT 기반 스마트 농업 시스템</p>
-                  <span
-                    >센서 네트워크와 데이터 분석을 통한 스마트 농업 관리를
-                    가능하게 서비스 제공합니다.</span
-                  >
-                  <img
-                    src="./src/img/refresh_icon.png"
-                    alt="뒤로 돌리기"
-                    class="back-icon"
-                  />
-                </div>
-              </div>
-              <div class="back">
-                <div class="inner">
-                  <p>
-                    스마트 팜에서 사용되는 IoT 기술과 센서 네트워크를 통해
-                    실시간으로 농작물 상태를 모니터링하고 데이터를 분석하여
-                    생산성을 극대화 서비스를 제공합니다.
-                  </p>
-                </div>
-              </div>
+        <div class="topic-grid drone-grid">
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/drone01.png" alt="AI 기반 자율 비행 시스템 도입 이미지" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">01</span>
+              <h3>자율 비행 기술</h3>
+              <p class="topic-kicker">AI 기반 자율 비행 시스템 도입</p>
+              <p>최신 AI 기술을 적용한 스마트 드론의 자율 비행 시스템을 제공하여 실시간 장애물 인식과 피해 조치 능력을 갖춘 드론 서비스 통하여 안전하고 효율적인 비행을 가능하게 합니다.</p>
             </div>
+          </article>
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/drone02.png" alt="다양한 산업 분야 드론 적용 이미지" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">02</span>
+              <h3>응용 사례</h3>
+              <p class="topic-kicker">다양한 산업 및 서비스 분야 적용 사례</p>
+              <p>스마트 드론이 농업, 건설, 물류 등 다양한 산업과 서비스 분야에서 서비스가 가능합니다.</p>
+            </div>
+          </article>
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/drone03.png" alt="신축공장 드론 서비스 이미지" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">03</span>
+              <h3>구축 사례(예정)</h3>
+              <p class="topic-kicker">4,400평 규모의 신축공장 드론 서비스</p>
+              <p>2MW 규모의 태양광 검사 서비스 및 공장 방범서비스</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="farm section-pad" id="sec4" aria-labelledby="farm-title">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> SMART FARM</p>
+            <h2 id="farm-title">스마트 팜 기술 소개<br /><span>디지털 농업의 혁신</span></h2>
           </div>
-          <div class="col" ontouchstart="this.classList.toggle('hover');">
-            <div class="container">
-              <div
-                class="front"
-                style="background-image: url(./src/img/smartFarm_02.png)"
-              >
-                <div class="inner">
-                  <p>구축 분야</p>
-                  <span>비닐하우스, 논/밭/산림 농약살포 서비스</span>
-                  <img
-                    src="./src/img/refresh_icon.png"
-                    alt="뒤로 돌리기"
-                    class="back-icon"
-                  />
-                </div>
-              </div>
-              <div class="back">
-                <div class="inner">
-                  <p>
-                    스마트 팜에서 사용되는 IoT 기술과 센서 네트워크를 통해
-                    실시간으로 농작물 상태를 모니터링하고 데이터를 분석하여
-                    생산성을 극대화 서비스를 제공합니다.
-                  </p>
-                </div>
-              </div>
+          <p class="section-intro">센서와 데이터로 재배 환경을 살피고 생산성을 높입니다.</p>
+        </div>
+        <div class="topic-grid">
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/smartFarm_01.png" alt="IoT 기반 스마트 농업 시스템" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">01</span>
+              <h3>IoT 기반 스마트 농업 시스템</h3>
+              <p>센서 네트워크와 데이터 분석을 통한 스마트 농업 관리를 가능하게 서비스 제공합니다.</p>
+              <p class="topic-note">스마트 팜에서 사용되는 IoT 기술과 센서 네트워크를 통해 실시간으로 농작물 상태를 모니터링하고 데이터를 분석하여 생산성을 극대화 서비스를 제공합니다.</p>
             </div>
+          </article>
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/smartFarm_02.png" alt="스마트 팜 구축 분야" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">02</span>
+              <h3>구축 분야</h3>
+              <p>비닐하우스, 논/밭/산림 농약살포 서비스</p>
+              <p class="topic-note">스마트 팜에서 사용되는 IoT 기술과 센서 네트워크를 통해 실시간으로 농작물 상태를 모니터링하고 데이터를 분석하여 생산성을 극대화 서비스를 제공합니다.</p>
+            </div>
+          </article>
+          <article class="topic-card reveal">
+            <figure class="media-frame"><img src="./src/img/smartFarm_03.png" alt="스마트 팜 구축 사례" /></figure>
+            <div class="topic-body">
+              <span class="topic-index">03</span>
+              <h3>구축 사례</h3>
+              <p>(추진중)</p>
+              <p class="topic-note">경기도 화훼단지 대상으로 협의중입니다.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects section-pad" id="projects" aria-labelledby="projects-title">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> SELECTED PROJECTS</p>
+            <h2 id="projects-title">말보다 수행으로,<br /><span>경험을 증명합니다.</span></h2>
           </div>
-          <div class="col" ontouchstart="this.classList.toggle('hover');">
-            <div class="container">
-              <div
-                class="front"
-                style="background-image: url(./src/img/smartFarm_03.png)"
-              >
-                <div class="inner">
-                  <p>구축 사례</p>
-                  <span>(추진중)</span>
-                  <img
-                    src="./src/img/refresh_icon.png"
-                    alt="뒤로 돌리기"
-                    class="back-icon"
-                  />
-                </div>
-              </div>
-              <div class="back">
-                <div class="inner">
-                  <p>경기도 화훼단지 대상으로 협의중입니다.</p>
-                </div>
-              </div>
+          <p class="section-intro">서로 다른 현장과 과제에서 축적한 경험을<br class="desktop-only" /> 구체적인 수행 범위와 결과로 소개합니다.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-korail reveal" data-project="korail">
+            <div class="project-top"><span class="project-kind">PUBLIC · RAIL</span><span class="project-number">01 / 04</span></div>
+            <figure class="project-visual"><img src="./src/img/projects/korail.jpg" alt="철도 선로와 운행 데이터를 다루는 데이터베이스 운영 화면" /></figure>
+            <div class="project-copy">
+              <p class="project-client">한국철도공사 · KORAIL</p>
+              <h3>EDB 데이터베이스<br />운영 및 기술지원</h3>
+              <p class="project-summary">철도 업무시스템 데이터베이스 운영과 운영 지식의 문서화·전달을 수행했습니다.</p>
             </div>
+            <div class="project-foot">
+              <div class="project-meta"><span>수행기간</span><strong>2025.06 – 2026.05</strong></div>
+              <div class="project-detail" id="detail-korail" aria-hidden="true">
+                <div class="project-detail-inner">
+                  <p>EDB DBA 용역 수행 기간 동안 데이터베이스 운영 업무를 담당하고, 운영 관련 자료 정리와 기술 설명, 후속 담당자 대상 업무 인수인계를 지원했습니다.</p>
+                  <span class="detail-tag">EDB DBA · 운영 문서화 · 기술 인수인계</span>
+                </div>
+              </div>
+              <button class="detail-toggle" type="button" aria-expanded="false" aria-controls="detail-korail">수행 내용 <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="project-card project-songun reveal" data-project="songun">
+            <div class="project-top"><span class="project-kind">MANUFACTURING · MES</span><span class="project-number">02 / 04</span></div>
+            <figure class="project-visual"><img src="./src/img/projects/songun.jpg" alt="인쇄 공장 설비를 실시간으로 관리하는 MES 현장" /></figure>
+            <div class="project-copy">
+              <p class="project-client">송운사</p>
+              <h3>스마트공장 고도화<br />MES 구축</h3>
+              <p class="project-summary">현장 업무에 맞춘 MES를 구축하고, 사업 최종평가에서 성공 판정을 받았습니다.</p>
+            </div>
+            <div class="project-foot">
+              <div class="project-meta"><span>최종평가</span><strong>성공 · 2026.08.12</strong></div>
+              <div class="project-detail" id="detail-songun" aria-hidden="true">
+                <div class="project-detail-inner">
+                  <p>송운사 스마트공장 고도화사업의 MES 구축을 수행했습니다. 사업 최종평가 결과는 2026년 8월 12일 성공으로 확인됐습니다.</p>
+                  <span class="detail-tag">스마트공장 고도화 · MES</span>
+                </div>
+              </div>
+              <button class="detail-toggle" type="button" aria-expanded="false" aria-controls="detail-songun">수행 내용 <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="project-card project-ilsin reveal" data-project="ilsin">
+            <div class="project-top"><span class="project-kind">SMART FACTORY · DATA LINK</span><span class="project-number">03 / 04</span></div>
+            <figure class="project-visual"><img src="./src/img/projects/ilsin.jpg" alt="계근 장비와 QR 코드로 제품 데이터를 연결하는 현장" /></figure>
+            <div class="project-copy">
+              <p class="project-client">일신하이폴리</p>
+              <h3>계근·QR 데이터 기반<br />MES 연계</h3>
+              <p class="project-summary">계근값과 QR·바코드 정보를 MES로 연결해 제품·LOT 단위 데이터 관리 기반을 마련했습니다.</p>
+            </div>
+            <div class="project-foot">
+              <div class="project-meta"><span>사업유형</span><strong>2026 경기도형 스마트공장 기초</strong></div>
+              <div class="project-detail" id="detail-ilsin" aria-hidden="true">
+                <div class="project-detail-inner">
+                  <p>계근 시스템과 QR·바코드 정보를 FW-MES로 연결했습니다. 제품·LOT 식별정보, 계근값, 처리 시각과 상태정보를 수집·관리할 수 있도록 데이터 흐름을 구성하고 현장 연계·시운전을 지원했습니다.</p>
+                  <span class="detail-tag">FW-MES · 계근 · QR/바코드</span>
+                </div>
+              </div>
+              <button class="detail-toggle" type="button" aria-expanded="false" aria-controls="detail-ilsin">수행 내용 <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="project-card project-keco reveal" data-project="keco">
+            <div class="project-top"><span class="project-kind">PUBLIC · DATA ARCHITECTURE</span><span class="project-number">04 / 04</span></div>
+            <figure class="project-visual"><img src="./src/img/projects/keco.jpg" alt="여러 정보시스템이 데이터 구조로 연결된 현황 분석" /></figure>
+            <div class="project-copy">
+              <p class="project-client">한국환경공단</p>
+              <h3>순환경제 데이터 플랫폼<br />ISP 데이터 현황분석</h3>
+              <p class="project-summary">19개 정보시스템을 분석 범위로 정리하고 주요 7개 시스템을 상세 분석했습니다.</p>
+            </div>
+            <div class="project-foot">
+              <div class="project-meta"><span>분석 범위</span><strong>19개 시스템 · 7개 중점 분석</strong></div>
+              <div class="project-detail" id="detail-keco" aria-hidden="true">
+                <div class="project-detail-inner">
+                  <p>ISP 데이터 아키텍처(DA) 부문에서 제공된 자료를 바탕으로 시스템 현황, 데이터 구조, 업무·연계 흐름, 표준과 품질 관점의 검토를 수행했습니다. 운영 DB 실데이터 검증 범위와는 구분해 소개합니다.</p>
+                  <span class="detail-tag">ISP · DA · 문서 기반 현황분석</span>
+                </div>
+              </div>
+              <button class="detail-toggle" type="button" aria-expanded="false" aria-controls="detail-keco">수행 내용 <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+        </div>
+        <p class="section-footnote"><span class="footnote-mark">i</span> 프로젝트명과 실적의 대외 공개는 고객사·기관의 공개 승인 범위에 따라 조정합니다.</p>
+      </section>
+
+      <section class="interlude dark-section" aria-label="퓨처워크의 일하는 방식">
+        <div class="interlude-lines" aria-hidden="true"></div>
+        <div class="interlude-content reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> FROM OPERATION TO INSIGHT</p>
+          <p class="interlude-statement">데이터를 이해하고,<br /><em>현장에서 작동하게.</em></p>
+          <span class="interlude-caption">운영 · 연계 · 구조화</span>
+        </div>
+        <div class="interlude-orbit" aria-hidden="true">
+          <div class="orbit-ring ring-a"></div>
+          <div class="orbit-ring ring-b"></div>
+          <div class="orbit-ring ring-c"></div>
+          <div class="orbit-core"></div>
+          <span class="orbit-node node-a"></span>
+          <span class="orbit-node node-b"></span>
+          <span class="orbit-node node-c"></span>
+        </div>
+      </section>
+
+      <section class="expertise section-pad" id="expertise" aria-labelledby="expertise-title">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> WHAT WE DO</p>
+            <h2 id="expertise-title">기술을 연결해<br /><span>현장에 맞게 구현합니다.</span></h2>
+          </div>
+          <p class="section-intro">기술 자체보다 업무와 데이터 흐름을 먼저 살핍니다.<br class="desktop-only" /> 필요한 범위를 정의하고 실제 운영까지 연결합니다.</p>
+        </div>
+        <div class="expertise-list">
+          <article class="expertise-row reveal">
+            <span class="expertise-index">A</span>
+            <div class="expertise-main"><h3>IT 컨설팅 · SI · ITO</h3><p>업무와 시스템 현황을 분석하고 구축부터 운영까지 이어지는 적용 방안을 설계합니다.</p></div>
+            <div class="expertise-tags"><span>현황분석</span><span>시스템 구축</span><span>운영 지원</span></div>
+          </article>
+          <article class="expertise-row reveal">
+            <span class="expertise-index">B</span>
+            <div class="expertise-main"><h3>스마트공장 · MES</h3><p>생산·계근·식별 데이터를 현장 업무에 맞게 수집하고 MES와 관련 시스템으로 연결합니다.</p></div>
+            <div class="expertise-tags"><span>MES</span><span>현장 데이터</span><span>시스템 연계</span></div>
+          </article>
+          <article class="expertise-row reveal">
+            <span class="expertise-index">C</span>
+            <div class="expertise-main"><h3>데이터 아키텍처 · DBA</h3><p>데이터 구조와 업무·연계 흐름을 파악하고 운영에 필요한 관리 체계와 기술 자료를 정리합니다.</p></div>
+            <div class="expertise-tags"><span>DA</span><span>EDB DBA</span><span>표준·품질</span></div>
+          </article>
+          <article class="expertise-row expertise-row-secondary reveal">
+            <span class="expertise-index">D</span>
+            <div class="expertise-main"><h3>스마트 드론 · 스마트 팜</h3><p>시설 모니터링과 재배 환경 관리 등 현장 적용 분야에 맞춘 스마트 기술 활용 방안을 제안합니다.</p></div>
+            <div class="expertise-tags"><span>현장 모니터링</span><span>IoT</span><span>적용 기획</span></div>
+          </article>
+        </div>
+        <div class="expertise-note"><span class="note-line"></span><p>실제 제공 범위와 현장 조건을 확인해 프로젝트별 수행 내용을 구체화합니다.</p></div>
+      </section>
+
+      <section class="approach dark-section" id="approach" aria-labelledby="approach-title">
+        <div class="approach-layout">
+          <div class="approach-heading reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> HOW WE WORK</p>
+            <h2 id="approach-title">요구를 파악하고,<br /><span>작동하는 구조로.</span></h2>
+            <p>현장의 과제를 데이터와 시스템의 언어로 바꾸고, 관계자와 함께 실행 가능한 범위로 정리합니다.</p>
+          </div>
+          <div class="approach-steps">
+            <article class="approach-step reveal"><span class="step-index">01</span><div><h3>현장과 업무를 읽습니다</h3><p>업무 흐름, 데이터 발생 지점, 운영 제약을 확인합니다.</p></div></article>
+            <article class="approach-step reveal"><span class="step-index">02</span><div><h3>데이터와 시스템을 연결합니다</h3><p>필요한 정보와 인터페이스, 역할 범위를 구체화합니다.</p></div></article>
+            <article class="approach-step reveal"><span class="step-index">03</span><div><h3>운영 가능한 결과로 정리합니다</h3><p>구축 결과와 문서, 인수인계를 현장 맥락에 맞춥니다.</p></div></article>
           </div>
         </div>
-      </div>
-    </section>
-    <!-- section 4 end -->
+        <div class="approach-bottom"><span>FUTUREWORK / FIELD NOTES</span><span class="approach-rule"></span><span>DESIGN FOR REAL OPERATIONS</span></div>
+      </section>
 
-    <!-- section 5 -->
-    <section class="smart-last mobileWowfade">
-      <div class="container">
-        <h3 class="title">
-          세상을 <span class="point-color">스마트화</span> 하겠습니다.
-        </h3>
-        <ul class="smart-last-list">
-          <li>
-            <div class="title-box">
-              <h4>스마트 공장 사업 추진</h4>
-              <img src="./src/img/down_icon.png" alt="드롭다운" />
+      <section class="initiative section-pad" aria-labelledby="initiative-title">
+        <h2 id="initiative-title" class="reveal">세상을 <span>스마트화</span> 하겠습니다.</h2>
+        <div class="fold-list">
+          <article class="fold reveal">
+            <button class="fold-toggle" type="button" aria-expanded="false" aria-controls="fold-1">스마트 공장 사업 추진 <span aria-hidden="true">+</span></button>
+            <div class="fold-panel" id="fold-1" aria-hidden="true">
+              <div class="fold-panel-inner">
+                <p>4400평 규모의 출판공장의 공정별 시스템화 (MES 시스템 구축) 는 물론이고 설비로봇과 기존 설비의 디지털화까지 구현하여 명실상부한 스마트공장 사업을 추진중입니다.</p>
+              </div>
             </div>
-            <p>
-              4400평 규모의 출판공장의 공정별 시스템화 (MES 시스템 구축) 는
-              물론이고 설비로봇과 기존 설비의 디지털화까지 구현하여 명실상부한
-              스마트공장 사업을 추진중입니다.
-            </p>
-          </li>
-          <li>
-            <div class="title-box">
-              <h4>인프라 사업 추진</h4>
-              <img src="./src/img/down_icon.png" alt="드롭다운" />
+          </article>
+          <article class="fold reveal">
+            <button class="fold-toggle" type="button" aria-expanded="false" aria-controls="fold-2">인프라 사업 추진 <span aria-hidden="true">+</span></button>
+            <div class="fold-panel" id="fold-2" aria-hidden="true">
+              <div class="fold-panel-inner">
+                <p>4400평 규모의 출판공장의 냉방.난방. 그리고 인쇄실의 냄새제거/(종이)분진제거/미세먼지 제거를 위한 공조시스템 구축예정입니다 (계약예정)</p>
+              </div>
             </div>
-            <p>
-              4400평 규모의 출판공장의 냉방.난방. 그리고 인쇄실의
-              냄새제거/(종이)분진제거/미세먼지 제거를 위한 공조시스템
-              구축예정입니다 (계약예정)
-            </p>
-          </li>
-          <li>
-            <div class="title-box">
-              <h4>스마트 드론 사업 추진</h4>
-              <img src="./src/img/down_icon.png" alt="드롭다운" />
+          </article>
+          <article class="fold reveal">
+            <button class="fold-toggle" type="button" aria-expanded="false" aria-controls="fold-3">스마트 드론 사업 추진 <span aria-hidden="true">+</span></button>
+            <div class="fold-panel" id="fold-3" aria-hidden="true">
+              <div class="fold-panel-inner">
+                <p>4400평 규모의 출판공장의 옥상의 태양광 모니터링과 경비 및 방범를 위한 스마트 드론을 통한 서비스 제공하기 위하여 개발 중입니다.</p>
+              </div>
             </div>
-            <p>
-              4400평 규모의 출판공장의 옥상의 태양광 모니터링과 경비 및 방범를
-              위한 스마트 드론을 통한 서비스 제공하기 위하여 개발 중입니다. 
-            </p>
-          </li>
-        </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="contact-layout">
+          <div class="contact-copy reveal">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> LET’S CONNECT</p>
+            <h2 id="contact-title">현장의 과제를<br /><span>함께 풀어보겠습니다.</span></h2>
+            <p>검토 중인 업무·데이터·시스템 과제를 알려 주세요.<br />담당자가 내용을 확인할 수 있도록 전달하겠습니다.</p>
+            <a class="contact-email">help@ftwk.co.kr</a>
+          </div>
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <label>성함 <input name="name" autocomplete="name" required placeholder="성함을 입력해 주세요" /></label>
+            <label>이메일 <input name="email" type="email" autocomplete="email" required placeholder="답변받으실 이메일" /></label>
+            <label>문의 분야
+              <select name="topic" required>
+                <option value="" disabled selected>분야를 선택해 주세요</option>
+                <option>IT 컨설팅 · SI · ITO</option>
+                <option>스마트공장 · MES</option>
+                <option>데이터 아키텍처 · DBA</option>
+                <option>스마트 드론 · 스마트 팜</option>
+                <option>기타</option>
+              </select>
+            </label>
+            <label>문의 내용 <textarea name="message" rows="3" required placeholder="프로젝트의 목표와 현재 상황을 간단히 적어 주세요"></textarea></label>
+            <label class="consent"><input type="checkbox" name="consent" required /><span>문의 답변을 위한 개인정보 수집·이용에 동의합니다. <small>(필수)</small></span></label>
+            <button class="button button-dark" type="submit">이메일로 문의하기 <span aria-hidden="true">↗</span></button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top" aria-label="퓨처워크 처음으로">
+        <img class="brand-logo" src="./src/img/logo.png" alt="" />
+        <span class="brand-name">FUTURE<span>WORK</span></span>
+      </a>
+      <div class="footer-details">
+        <strong>(주)퓨처워크</strong>
+        <span>대표 류승신</span>
+        <span>경기도 김포시 풍무2로 25, 3층 301호(풍무동)</span>
+        <span>팩스 031-624-1868</span>
       </div>
-    </section>
-    <!-- section 5 end -->
-
-    <!-- footer -->
-    <footer class="footer">
-      <div class="main-footer container">
-        <div class="left-cont">
-          <ul class="menu-list">
-            <li>
-              <a href="#sec1">회사소개</a>
-            </li>
-            <li>
-              <a href="#sec2">스마트 공장</a>
-            </li>
-            <li>
-              <a href="#sec3">스마트 드론</a>
-            </li>
-            <li>
-              <a href="#sec4">스마트 팜</a>
-            </li>
-          </ul>
-
-          <ul class="company-list">
-            <li>경기도 김포시 풍무2로 25, 3층 301호(풍무동)</li>
-            <li>팩스 : 031-624-1868</li>
-            <li>상호 : (주)퓨처워크</li>
-            <li>대표 : 류 승 신</li>
-          </ul>
-        </div>
-
-        <div class="right-cont">
-          <p>Contact us</p>
-          <span>E-mail . help@ftwk.co.kr</span>
-        </div>
-      </div>
-
-      <div class="sub-footer">
-        <div class="container">
-          <p>FUTUREWORK © 2024. All Rights Reserved.</p>
-          <span>Future Work</span>
-        </div>
+      <a class="footer-mail" href="mailto:help@ftwk.co.kr">help@ftwk.co.kr</a>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> FUTUREWORK. All rights reserved.</span>
+        <a href="#top">BACK TO TOP ↑</a>
       </div>
     </footer>
-    <!-- footer end-->
+    <dialog class="modal" id="songun-modal" aria-labelledby="songun-modal-title">
+      <button class="modal-close" type="button" data-close-modal>닫기</button>
+      <p class="biz-kicker">SONGUNSA · MES</p>
+      <h3 id="songun-modal-title">송운사 스마트공장 MES 구축</h3>
+      <p class="modal-lead">2024년 선도형 스마트공장 구축지원사업으로 완료한 송운사 MES 구축 내용입니다. 최종평가는 2026.08.12 성공입니다.</p>
+      <img src="./src/img/site_blur.png" alt="송운사 선도형 스마트공장 협약 현황. 도입기업 송운사, 공급기업 퓨처워크." />
+      <dl class="modal-facts">
+        <div><dt>도입기업</dt><dd>송운사</dd></div>
+        <div><dt>공급기업</dt><dd>퓨처워크</dd></div>
+        <div><dt>사업</dt><dd>2024년 선도형 스마트공장 구축지원사업</dd></div>
+        <div><dt>완료</dt><dd>2026.08.12</dd></div>
+        <div><dt>최종평가</dt><dd>성공 · 2026.08.12</dd></div>
+      </dl>
+      <p>인쇄 공정 데이터를 실시간으로 모아 송운사 현장 업무에 맞춘 MES를 구축했습니다. 제조 현황을 집계하고 ERP 등 관련 업무에서 데이터를 쓸 수 있도록 연결했으며, 사업 최종평가에서 성공 판정을 받았습니다.</p>
+    </dialog>
+    <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
   </body>
 </html>
