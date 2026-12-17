@@ -28,7 +28,8 @@
 **💻 Frontend 개발 (Web Frontend / Vanilla JS)**
 * 프레임워크 없이 순수 **HTML5 / CSS3 / JavaScript (Vanilla JS)** 기반 구조 작성으로 가볍고 빠른 웹 페이지 성능 확보
 * 메인 비주얼 섹션, 사업 영역별(스마트 공장/드론/팜) Interactive UI 및 아코디언/드롭다운 동작 script 구현
-* 이메일 문의 접수(`help@ftwk.co.kr`) 및 상단 네비게이션 섹션 이동 UX 적용
+* 홈페이지 문의 영역에 `help@ftwk.co.kr`를 표시합니다. **주소 복사**를 눌러 이메일 주소를 복사할 수 있습니다.
+* 상단 네비게이션 섹션 이동 UX 적용
 
 **⚙️ Deployment & Infra (GitHub Pages & Domain)**
 * **자동 배포 파이프라인 구축**: GitHub Repository의 `main` 브랜치 연동 기반 GitHub Pages 빌드/배포 환경 세팅

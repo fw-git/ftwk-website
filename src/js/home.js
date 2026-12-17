@@ -5,7 +5,6 @@
   var menu = document.querySelector(".menu-toggle");
   var nav = document.querySelector(".primary-nav");
   var canvas = document.getElementById("data-sphere");
-  var form = document.getElementById("contact-form");
   var year = document.getElementById("year");
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var allowTilt = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
@@ -168,49 +167,32 @@
     });
   }
 
-  if (form) {
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      var note = document.getElementById("form-note");
-      var data = new FormData(form);
-      var name = String(data.get("name") || "").trim();
-      var email = String(data.get("email") || "").trim();
-      var topic = String(data.get("topic") || "").trim();
-      var message = String(data.get("message") || "").trim();
-      var consent = form.querySelector('[name="consent"]');
-      var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  var contactEmail = document.getElementById("contact-email");
+  var copyButton = document.getElementById("contact-copy-button");
+  var copyStatus = document.getElementById("contact-copy-status");
 
-      if (!name || !email || !topic || !message || !consent.checked) {
-        note.textContent = "필수 항목을 입력해 주세요.";
-        if (!name) form.name.focus();
-        else if (!email) form.email.focus();
-        else if (!topic) form.topic.focus();
-        else if (!message) form.message.focus();
-        else consent.focus();
-        return;
-      }
-      if (!emailOk) {
-        note.textContent = "이메일 주소를 확인해 주세요.";
-        form.email.focus();
-        return;
+  if (contactEmail && copyButton && copyStatus) {
+    copyButton.hidden = false;
+    copyButton.addEventListener("click", async function () {
+      copyStatus.textContent = "";
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(contactEmail.textContent.trim());
+          copyStatus.textContent = "이메일 주소를 복사했습니다.";
+          return;
+        }
+      } catch {
+        // If clipboard access is blocked, select the address for manual copying.
       }
 
-      var subject = "퓨처워크 홈페이지 문의 - " + topic;
-      var body =
-        "성함: " +
-        name +
-        "\n이메일: " +
-        email +
-        "\n문의 분야: " +
-        topic +
-        "\n\n문의 내용\n" +
-        message;
-      note.textContent = "이메일 작성창에서 내용을 확인한 뒤 보내기를 완료해 주세요.";
-      window.location.href =
-        "mailto:help@ftwk.co.kr?subject=" +
-        encodeURIComponent(subject) +
-        "&body=" +
-        encodeURIComponent(body);
+      var selection = window.getSelection();
+      if (selection) {
+        var range = document.createRange();
+        range.selectNodeContents(contactEmail);
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      copyStatus.textContent = "주소를 직접 복사해 주세요.";
     });
   }
 
