@@ -1165,10 +1165,20 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 @media (max-width: 767px) {
   .hero-description { font-size: 14px; }
   .hero-proof { margin-top: 28px; }
+  .section-head > div,
+  .approach-heading,
+  .contact-copy { container-type: inline-size; }
   .section-head h2,
   .contact h2,
-  .approach-heading h2,
+  .approach-heading h2 {
+    font-size: clamp(20px, calc(100cqi / 13.4), 38px);
+    word-break: keep-all;
+  }
   .interlude-statement { font-size: clamp(30px, 8.4vw, 38px); }
+  .hero h1 {
+    font-size: clamp(22px, calc(100cqi / 9.8), 32px);
+    word-break: keep-all;
+  }
   .project-card {
     grid-template-columns: minmax(0, 1fr);
     min-height: 0;
@@ -1346,6 +1356,13 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   letter-spacing: -0.05em;
   line-height: 1.25;
 }
+@media (max-width: 767px) {
+  .initiative { container-type: inline-size; }
+  .initiative h2 {
+    font-size: clamp(20px, calc(100cqi / 10.9), 32px);
+    word-break: keep-all;
+  }
+}
 .initiative h2 span { color: #5aa9a3; }
 .fold { border-bottom: 1px solid var(--line); }
 .fold-toggle {
@@ -1495,6 +1512,13 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   line-height: 1.2;
   letter-spacing: -0.04em;
   font-weight: 620;
+}
+@media (max-width: 767px) {
+  .ai-hero-copy { container-type: inline-size; }
+  .ai-hero-copy h2 {
+    font-size: clamp(20px, calc(100cqi / 11.1), 26px);
+    word-break: keep-all;
+  }
 }
 .ai-hero-copy h2 em {
   color: #93e7df;
