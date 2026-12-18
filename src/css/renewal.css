@@ -566,6 +566,8 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   letter-spacing: -0.045em;
   margin: 0 0 12px;
   font-weight: 600;
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 .project-summary {
   max-width: 415px;
@@ -573,6 +575,8 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   color: #63737e;
   line-height: 1.7;
   margin: 0;
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 .project-foot { grid-column: 1 / -1; margin-top: 8px; }
 .project-meta {
@@ -1165,7 +1169,31 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .contact h2,
   .approach-heading h2,
   .interlude-statement { font-size: clamp(30px, 8.4vw, 38px); }
-  .project-copy h3 { font-size: 22px; }
+  .project-card {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+  .project-visual {
+    grid-column: 1;
+    grid-row: 2;
+    height: 180px;
+  }
+  .project-copy {
+    grid-column: 1;
+    grid-row: 3;
+    max-width: none;
+    margin-top: 16px;
+    container-type: inline-size;
+  }
+  .project-copy h3 {
+    font-size: 22px;
+    white-space: nowrap;
+  }
+  .project-copy h3 br { display: none; }
+  .project-korail .project-copy h3 { font-size: clamp(12px, calc(100cqi / 14), 22px); }
+  .project-songun .project-copy h3 { font-size: clamp(12px, calc(100cqi / 11.4), 22px); }
+  .project-ilsin .project-copy h3 { font-size: clamp(12px, calc(100cqi / 12.3), 22px); }
+  .project-keco .project-copy h3 { font-size: clamp(12px, calc(100cqi / 17.2), 22px); }
   .visual-caption,
   .visual-foot { letter-spacing: 0.08em; }
   .label-icon { width: 40px; height: 40px; font-size: 12px; letter-spacing: 0; }
@@ -1189,7 +1217,6 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .scroll-cue span { letter-spacing: 0.08em; }
   .proof-strip-inner > div { padding: 14px 12px; font-size: 13px; gap: 10px; }
   .project-card { padding: 21px 18px 0; }
-  .project-copy { max-width: 76%; }
   .detail-toggle { width: calc(100% + 36px); margin-left: -18px; margin-right: -18px; padding: 0 18px; }
   .interlude-statement { font-size: clamp(28px, 8vw, 34px); }
   .interlude-orbit { width: 150px; height: 150px; right: -36px; }
