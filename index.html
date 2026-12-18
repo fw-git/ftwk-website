@@ -30,6 +30,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
     <link rel="stylesheet" href="./src/css/renewal.css" />
     <script src="./src/js/home.js" defer></script>
+    <script type="module" src="./src/js/ai-datacenter.js"></script>
   </head>
   <body id="top">
     <a class="skip-link" href="#main">본문 바로가기</a>
@@ -42,6 +43,7 @@
         <span></span><span></span>
       </button>
       <nav class="primary-nav" id="primary-nav" aria-label="주요 메뉴">
+        <a href="#ai-center">AI 데이터센터</a>
         <a href="#sec1">회사소개</a>
         <a href="#sec2">스마트 공장</a>
         <a href="#sec3">스마트 드론</a>
@@ -73,9 +75,18 @@
         <div class="hero-visual" aria-label="데이터 허브를 중심으로 철도 데이터베이스, 제조 MES, 공공 데이터가 연결되는 3D 시각화" role="img">
           <div class="visual-caption"><span>CONNECTED OPERATIONS</span><span>FW / 01</span></div>
           <canvas id="data-sphere" aria-hidden="true"></canvas>
-          <div class="orbit-label label-rail"><span class="label-icon">DB</span><span>RAIL<br /><small>DATABASE</small></span></div>
-          <div class="orbit-label label-mes"><span class="label-icon">MES</span><span>SMART<br /><small>FACTORY</small></span></div>
-          <div class="orbit-label label-public"><span class="label-icon">DA</span><span>PUBLIC<br /><small>DATA</small></span></div>
+          <div class="orbit-label label-rail" tabindex="0">
+            <span class="label-icon">DB</span><span>RAIL<br /><small>DATABASE</small></span>
+            <p class="orbit-note"><strong>한국철도공사</strong> 업무시스템 데이터베이스 운영과 운영 지식의 문서화·전달을 수행했습니다.</p>
+          </div>
+          <div class="orbit-label label-mes" tabindex="0">
+            <span class="label-icon">MES</span><span>SMART<br /><small>FACTORY</small></span>
+            <p class="orbit-note"><strong>송운사</strong> 현장 업무에 맞춘 MES를 구축하고, 사업 최종평가에서 성공 판정을 받았습니다.</p>
+          </div>
+          <div class="orbit-label label-public" tabindex="0">
+            <span class="label-icon">DA</span><span>PUBLIC<br /><small>DATA</small></span>
+            <p class="orbit-note"><strong>한국환경공단</strong> 순환경제 데이터 플랫폼에서 19개 정보시스템을 분석 범위로 정리하고, 주요 7개 시스템을 상세 분석했습니다.</p>
+          </div>
           <div class="visual-foot"><span>DATA IN MOTION</span><span class="visual-track"><i></i></span><span>37.56° N</span></div>
         </div>
         <a class="scroll-cue" href="#projects"><span>SCROLL TO EXPLORE</span><i></i></a>
@@ -91,11 +102,187 @@
         </div>
       </section>
 
+      <section class="ai-center dark-section" id="ai-center" aria-labelledby="ai-center-title">
+        <div class="ai-ambient-grid" aria-hidden="true"></div>
+        <div class="ai-topline">
+          <span class="ai-project-code">FW / AI INFRASTRUCTURE</span>
+          <span class="ai-topline-note">기획 단계 개념 시각화 · 실제 설계도 아님</span>
+        </div>
+
+        <div class="ai-hero-grid">
+          <div class="ai-hero-copy reveal">
+            <p class="ai-kicker"><span class="ai-kicker-line"></span><span>FUTUREWORK · AI INFRASTRUCTURE</span></p>
+            <span class="ai-status"><i></i><span>AI 데이터센터 구축 사업 추진</span></span>
+            <h2 id="ai-center-title">AI의 다음 가능성을<br /><em>받쳐 줄 인프라를 준비합니다.</em></h2>
+            <p class="ai-lead">
+              AI 모델이 학습하고 서비스를 제공하려면 연산 장비뿐 아니라 전력, 냉각, 네트워크와 운영 체계가 함께 필요합니다.
+              퓨처워크는 AI 인프라 수요에 대응하기 위한 AI 데이터센터 구축 사업을 추진하고 있습니다.
+            </p>
+            <div class="ai-size-card">
+              <div class="ai-size-label"><span>목표 사업 규모</span><b>PROJECT SCALE</b></div>
+              <strong>5,000억 원 이상</strong>
+              <p>
+                5,000억 원 이상을 목표로 하는 사업 규모입니다. 사업 추진 목표이며 확정 투자·수주 금액 또는 운영 중인 시설을 뜻하지 않습니다.
+              </p>
+              <div class="ai-size-rule" aria-hidden="true"><i></i></div>
+            </div>
+            <p class="ai-capital-note">해외 자금 유치와 글로벌 파트너 협력을 추진 중입니다. 투자 확정이나 모집 완료를 뜻하지 않습니다.</p>
+            <div class="ai-hero-actions">
+              <a class="button button-primary" href="#contact">AI 데이터센터 사업 협력 문의 <span aria-hidden="true">↗</span></a>
+              <a class="ai-text-link" href="#ai-project-brief">프로젝트 추진 방향 <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+
+          <div class="ai-visual-column reveal">
+            <div class="ai-visual-heading">
+              <span>AI CAMPUS / PROJECT VISUALIZATION</span>
+              <span class="visual-state"><i></i><span>개념 시각화</span></span>
+            </div>
+            <div
+              class="ai-visual-stage"
+              id="ai-visual-stage"
+              data-focus="compute"
+              aria-label="AI 데이터센터 캠퍼스의 개념 시각화. 요소를 선택하면 설명이 바뀝니다."
+            >
+              <div class="ai-scene-zoom">
+              <img
+                class="ai-campus-scene"
+                src="./src/img/ai/ai-campus-concept.png"
+                width="1672"
+                height="941"
+                alt="서버 랙이 보이는 AI 데이터센터 단면과 전력·냉각 설비를 표현한 개념 이미지"
+              />
+              <div class="ai-focus-shade" aria-hidden="true"></div>
+              <div class="ai-hotspots">
+                <button type="button" class="ai-hotspot is-active" data-layer="compute" data-place="above" aria-pressed="true">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="hotspot-ring" aria-hidden="true"></span>
+                  <span class="hotspot-dot" aria-hidden="true"></span>
+                  <span class="hotspot-label"><b>01</b>연산</span>
+                </button>
+                <button type="button" class="ai-hotspot" data-layer="power" data-place="below-end" aria-pressed="false">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="hotspot-ring" aria-hidden="true"></span>
+                  <span class="hotspot-dot" aria-hidden="true"></span>
+                  <span class="hotspot-label"><b>02</b>전력</span>
+                </button>
+                <button type="button" class="ai-hotspot" data-layer="cooling" data-place="above-end" aria-pressed="false">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="hotspot-ring" aria-hidden="true"></span>
+                  <span class="hotspot-dot" aria-hidden="true"></span>
+                  <span class="hotspot-label"><b>03</b>냉각</span>
+                </button>
+                <button type="button" class="ai-hotspot" data-layer="network" data-place="above" aria-pressed="false">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="hotspot-ring" aria-hidden="true"></span>
+                  <span class="hotspot-dot" aria-hidden="true"></span>
+                  <span class="hotspot-label"><b>04</b>네트워크</span>
+                </button>
+                <button type="button" class="ai-hotspot" data-layer="operations" data-place="above" aria-pressed="false">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="hotspot-ring" aria-hidden="true"></span>
+                  <span class="hotspot-dot" aria-hidden="true"></span>
+                  <span class="hotspot-label"><b>05</b>운영</span>
+                </button>
+              </div>
+              </div>
+              <div class="ai-scene-fade" aria-hidden="true"></div>
+              <div class="ai-scene-caption">
+                <span class="caption-mark"></span>
+                <span>기획 단계 개념 시각화 · 실제 설계도 아님</span>
+                <span>FW / 001</span>
+              </div>
+            </div>
+            <div class="ai-interaction-bar">
+              <div class="ai-layer-tabs" role="group" aria-label="데이터센터 구성 요소 선택">
+                <button type="button" class="ai-layer is-active" data-layer="compute" aria-pressed="true"><span>01</span><b>연산</b></button>
+                <button type="button" class="ai-layer" data-layer="power" aria-pressed="false"><span>02</span><b>전력</b></button>
+                <button type="button" class="ai-layer" data-layer="cooling" aria-pressed="false"><span>03</span><b>냉각</b></button>
+                <button type="button" class="ai-layer" data-layer="network" aria-pressed="false"><span>04</span><b>네트워크</b></button>
+                <button type="button" class="ai-layer" data-layer="operations" aria-pressed="false"><span>05</span><b>운영</b></button>
+              </div>
+              <div class="ai-layer-copy" aria-live="polite" aria-atomic="true">
+                <span class="ai-layer-kicker">01 / COMPUTE</span>
+                <h3>AI 연산 인프라</h3>
+                <p>AI 모델을 학습하고 서비스를 실행하는 컴퓨팅 기반입니다.</p>
+              </div>
+            </div>
+            <p class="ai-visual-footnote">
+              기획 단계 개념 시각화입니다. 실제 부지·시설·설계 및 확정된 사업 파트너를 나타내지 않습니다.
+            </p>
+          </div>
+          <div class="ai-size-card ai-size-card-review">
+            <div class="review-head">
+              <span class="review-kicker">REVIEW BUDGET</span>
+              <span class="review-title">회장 승인 · 사업타당성 검토 예산</span>
+            </div>
+            <strong>10억 원</strong>
+            <ul class="review-notes">
+              <li>검토를 진행하기 위해 승인된 예산입니다.</li>
+              <li>집행을 마친 금액, 투자로 받은 금액, 총사업비와는 다른 항목입니다.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ai-use-cases" id="ai-project-brief">
+          <div class="usecase-heading">
+            <p class="ai-kicker"><span class="ai-kicker-line"></span><span>WHAT AI INFRASTRUCTURE ENABLES</span></p>
+            <h3>AI가 필요한 곳에<br /><em>연산 기반을 제공합니다.</em></h3>
+            <p>아래는 AI 데이터센터가 지원할 수 있는 활용 사례 예시이며, 확정 고객이나 계약 실적을 뜻하지 않습니다.</p>
+          </div>
+          <div class="usecase-cards">
+            <article class="usecase-card">
+              <span>01 / TRAIN</span>
+              <h4>AI 학습·모델 개발</h4>
+              <p>AI 기업과 연구팀이 모델을 학습하고 검증하는 데 필요한 연산 환경을 검토합니다.</p>
+            </article>
+            <article class="usecase-card">
+              <span>02 / INFER</span>
+              <h4>AI 서비스 운영</h4>
+              <p>대화형 AI와 산업용 AI 서비스의 요청을 처리하는 기반을 검토합니다.</p>
+            </article>
+            <article class="usecase-card">
+              <span>03 / RESEARCH</span>
+              <h4>산업·공공·연구</h4>
+              <p>대규모 데이터 분석과 시뮬레이션을 위한 협력 가능성을 살펴봅니다.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="ai-faq" aria-labelledby="ai-faq-title">
+          <h3 id="ai-faq-title">자주 묻는 질문</h3>
+          <details>
+            <summary>AI 데이터센터는 무엇인가요?</summary>
+            <p>AI 연산에 필요한 컴퓨터와 데이터센터 기반 설비(전력·냉각·네트워크·운영)를 함께 운영하는 시설입니다.</p>
+          </details>
+          <details>
+            <summary>퓨처워크는 어떤 사업을 추진하나요?</summary>
+            <p>목표 사업 규모 5,000억 원 이상과, 회장 승인을 받은 사업타당성 검토 예산 10억 원을 구분해서 안내합니다. 10억 원은 검토 예산 승인이며, 집행을 마친 금액이나 투자 유치액이 아닙니다. 해외 자금 유치와 글로벌 파트너 협력은 추진 중입니다.</p>
+          </details>
+          <details>
+            <summary>지금 바로 이용 신청이 가능한가요?</summary>
+            <p>현재 홈페이지 안내는 사업 추진·협력 문의를 위한 것이며, 상용 운영 서비스의 신청을 의미하지 않습니다.</p>
+          </details>
+        </div>
+
+        <div class="ai-partner-band">
+          <div>
+            <span>COLLABORATION</span>
+            <h3>AI 인프라 사업 협력 가능성을 함께 검토합니다.</h3>
+            <p>사업·기술·인프라 파트너와의 협력 문의를 환영합니다. 아래 버튼은 기존 문의 안내로 이동합니다.</p>
+          </div>
+          <a href="#contact">AI 데이터센터 사업 협력 문의 <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="ai-legal-note">
+          본 화면은 사업 개요와 협력 문의를 위한 안내입니다. 확정 투자·수주 금액, 투자조건, 예상수익률 또는 상용 서비스 제공을 제시하지 않습니다.
+        </p>
+      </section>
+
       <section class="about section-pad" id="sec1" aria-labelledby="about-title">
         <div class="section-head reveal">
           <div>
             <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> WHO ARE WE</p>
-            <h2 id="about-title">혁신을 주도하는 기업 퓨쳐워크,<br /><span>미래를 설계하다</span></h2>
+            <h2 id="about-title">혁신을 주도하는 기업 퓨처워크,<br /><span>미래를 설계하다</span></h2>
           </div>
           <p class="section-intro">4차 산업혁명과 에너지 혁명 속에서 고객 맞춤형 솔루션으로 미래를 선도합니다.</p>
         </div>
@@ -113,15 +300,7 @@
             <div class="topic-body">
               <span class="topic-index">02</span>
               <h3>스마트 공장과 산업단지의 혁신</h3>
-              <p>올해 스마트 공장 사업을 통해 목표 매출 20억 원 중 설립 2달 만에 15%를 달성하였습니다. 현재 민간기업을 대상으로 IT 컨설팅 및 통합 시스템 구축 사업을 추진 중이며, 목표 매출은 25억 원입니다. 차별화된 IT 구축 기술을 통해 통합 시스템을 구축하여 공장주들의 개별 니즈를 만족시킬 수 있습니다.</p>
-            </div>
-          </article>
-          <article class="topic-card reveal">
-            <figure class="media-frame"><img src="./src/img/whoarewe03.png" alt="양방향 플랫폼 보유" /></figure>
-            <div class="topic-body">
-              <span class="topic-index">03</span>
-              <h3>양방향 플랫폼 보유</h3>
-              <p>대기업은 대기업 중심의 단방향 사업 전략을 추진 중입니다. 하지만 당사의 제품은 양방향 플랫폼을 통해 다른 기업과 협업 및 상생이 가능합니다. 또한, 당사 제품은 모듈 형식으로 제공할 수 있는 것이 큰 특장점이며, 국내뿐만 아니라 해외 수출도 용이합니다.</p>
+              <p>현재 민간기업을 대상으로 IT 컨설팅 및 통합 시스템 구축 사업을 추진 중입니다. 현장 업무에 맞춘 시스템으로 공장의 개별 요구를 반영합니다.</p>
             </div>
           </article>
         </div>
@@ -145,7 +324,7 @@
               <p>제조 현장 Data를 실시간으로 집계하여 자원의 낭비를 줄이고 자원을 효율화하여 제조 경쟁력을 높이며, ERP 시스템에서도 데이터 사용이 가능합니다.</p>
               <div class="biz-chip">
                 <img src="./src/img/factory_gif1.gif" alt="" />
-                <button class="chip-toggle" type="button" data-modal="songun-modal">선도형 스마트 공장 완료(2026.08.12)</button>
+                <span>선도형 스마트 공장 완료</span>
               </div>
             </div>
           </article>
@@ -210,8 +389,8 @@
             <div class="topic-body">
               <span class="topic-index">03</span>
               <h3>구축 사례(예정)</h3>
-              <p class="topic-kicker">4,400평 규모의 신축공장 드론 서비스</p>
-              <p>2MW 규모의 태양광 검사 서비스 및 공장 방범서비스</p>
+              <p class="topic-kicker">4,400평 규모 신축공장 드론</p>
+              <p>2MW 규모 태양광 검사와 공장 방범 적용을 진행 중입니다.</p>
             </div>
           </article>
         </div>
@@ -435,7 +614,7 @@
             <button class="fold-toggle" type="button" aria-expanded="false" aria-controls="fold-3">스마트 드론 사업 추진 <span aria-hidden="true">+</span></button>
             <div class="fold-panel" id="fold-3" aria-hidden="true">
               <div class="fold-panel-inner">
-                <p>4400평 규모의 출판공장의 옥상의 태양광 모니터링과 경비 및 방범를 위한 스마트 드론을 통한 서비스 제공하기 위하여 개발 중입니다.</p>
+                <p>4,400평 규모 출판공장 옥상의 태양광 모니터링과 경비·방범을 위한 스마트 드론 적용을 진행 중입니다.</p>
               </div>
             </div>
           </article>
@@ -492,21 +671,6 @@
         <a href="#top">BACK TO TOP ↑</a>
       </div>
     </footer>
-    <dialog class="modal" id="songun-modal" aria-labelledby="songun-modal-title">
-      <button class="modal-close" type="button" data-close-modal>닫기</button>
-      <p class="biz-kicker">SONGUNSA · MES</p>
-      <h3 id="songun-modal-title">송운사 스마트공장 MES 구축</h3>
-      <p class="modal-lead">2024년 선도형 스마트공장 구축지원사업으로 완료한 송운사 MES 구축 내용입니다. 최종평가는 2026.08.12 성공입니다.</p>
-      <img src="./src/img/site_blur.png" alt="송운사 선도형 스마트공장 협약 현황. 도입기업 송운사, 공급기업 퓨처워크." />
-      <dl class="modal-facts">
-        <div><dt>도입기업</dt><dd>송운사</dd></div>
-        <div><dt>공급기업</dt><dd>퓨처워크</dd></div>
-        <div><dt>사업</dt><dd>2024년 선도형 스마트공장 구축지원사업</dd></div>
-        <div><dt>완료</dt><dd>2026.08.12</dd></div>
-        <div><dt>최종평가</dt><dd>성공 · 2026.08.12</dd></div>
-      </dl>
-      <p>인쇄 공정 데이터를 실시간으로 모아 송운사 현장 업무에 맞춘 MES를 구축했습니다. 제조 현황을 집계하고 ERP 등 관련 업무에서 데이터를 쓸 수 있도록 연결했으며, 사업 최종평가에서 성공 판정을 받았습니다.</p>
-    </dialog>
     <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
   </body>
 </html>
