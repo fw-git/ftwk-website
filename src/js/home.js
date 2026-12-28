@@ -72,6 +72,64 @@
   });
   syncNav();
 
+  var faq = document.querySelector(".ai-faq");
+  if (faq) {
+    faq.classList.add("faq-ready");
+    faq.querySelectorAll("details").forEach(function (item) {
+      var summary = item.querySelector("summary");
+      var panel = item.querySelector(".faq-panel");
+      if (!summary || !panel) return;
+
+      var closeTimer = 0;
+      var onCloseEnd = null;
+
+      function clearClose() {
+        if (onCloseEnd) {
+          panel.removeEventListener("transitionend", onCloseEnd);
+          onCloseEnd = null;
+        }
+        if (closeTimer) {
+          window.clearTimeout(closeTimer);
+          closeTimer = 0;
+        }
+      }
+
+      function finishClose() {
+        clearClose();
+        if (!item.classList.contains("is-open")) item.open = false;
+      }
+
+      summary.addEventListener("click", function (event) {
+        event.preventDefault();
+        clearClose();
+
+        if (item.classList.contains("is-open")) {
+          item.classList.remove("is-open");
+          if (reduceMotion) {
+            item.open = false;
+            return;
+          }
+          onCloseEnd = function (endEvent) {
+            if (endEvent.target !== panel) return;
+            if (endEvent.propertyName && endEvent.propertyName !== "grid-template-rows") return;
+            finishClose();
+          };
+          panel.addEventListener("transitionend", onCloseEnd);
+          closeTimer = window.setTimeout(finishClose, 500);
+          return;
+        }
+
+        item.open = true;
+        if (reduceMotion) {
+          item.classList.add("is-open");
+          return;
+        }
+        void panel.offsetHeight;
+        item.classList.add("is-open");
+      });
+    });
+  }
+
   document.querySelectorAll(".fold-toggle").forEach(function (button) {
     button.addEventListener("click", function () {
       var panel = document.getElementById(button.getAttribute("aria-controls"));
